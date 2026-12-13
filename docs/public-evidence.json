@@ -1,8 +1,12 @@
 {
   "Testes Python": "8 aprovados",
   "Dependências Python": "0 vulnerabilidades conhecidas na auditoria registrada",
-  "Navegador": "Fluxo local inspecionado; detalhes em coordinator-review.md",
+  "Navegador": "Chromium real em CI: desktop 1280×900 e mobile 390×844; screenshots inspecionadas",
   "Dados": "Sintéticos / autorizados; limitações no README",
   "Hospedagem": "Apresentação estática; aplicação completa local",
-  "Custos contratados": "R$ 0"
+  "Custos contratados": "R$ 0",
+  "Testes E2E": "2 aprovados; cenários reais com backend Uvicorn e SQLite",
+  "CI verificado": "https://github.com/viniciuscribeiro/real-time-fraud-detection/actions/runs/49058067999",
+  "Commit validado": "0e3172601822a9b0d2f741cae7fd076dc28c545d",
+  "Capturas reais": "docs/screenshots/desktop.png e docs/screenshots/mobile.png"
 }
