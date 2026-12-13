@@ -1,0 +1,32 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "model": {
+    "precision": 0.9136690647482014,
+    "recall": 0.8698630136986302,
+    "f1": 0.8912280701754386,
+    "false_positive_rate": 0.01405152224824356,
+    "confusion": {
+      "tn": 842,
+      "fp": 12,
+      "fn": 19,
+      "tp": 127
+    },
+    "samples": 1000,
+    "seed": 2026,
+    "threshold": 0.65,
+    "batch_ms": 7.432,
+    "throughput_per_second": 134546.04,
+    "mean_inference_ms": 0.0074,
+    "dataset": "Independent synthetic test seed; same generator family as training. Not external validation.",
+    "scope": "Model-only batch benchmark; excludes queue, persistence and network."
+  },
+  "pipeline": {
+    "count": 100,
+    "status": "completed",
+    "elapsed_seconds": 13.298231300001135,
+    "events_per_second": 7.519797012403557,
+    "queue_latency_p95_ms": 12583.385,
+    "scope": "TestClient ASGI queue, single worker, model and SQLite persistence; excludes physical network"
+  }
+}

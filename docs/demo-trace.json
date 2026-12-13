@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Read actual persisted synthetic events",
+    "facts": {
+      "Persisted events returned": 3,
+      "Alerts in returned events": 0,
+      "Pipeline": "Local bounded queue + worker + SQLite",
+      "Transport": "Real Uvicorn WebSocket verified separately"
+    }
+  },
+  {
+    "title": "Inspect configured review rules",
+    "facts": {
+      "Probability threshold": 0.65,
+      "Amount limit BRL": 1000.0,
+      "Alert decision": "Probability threshold OR amount rule",
+      "Explanation": "Heuristic factors, not causal attribution"
+    }
+  },
+  {
+    "title": "Evaluate an independent synthetic seed",
+    "facts": {
+      "Samples / test seed": "1000 / 2026",
+      "Precision / recall": "0.9137 / 0.8699",
+      "F1": "0.8912",
+      "Scope": "Synthetic generator family; model-only batch evaluation"
+    }
+  }
+]
